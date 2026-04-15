@@ -8,7 +8,9 @@ export default function Dalal() {
   return (
     <main>
       {/* Hero */}
-      <section className="min-h-[60vh] flex items-center justify-center relative" style={{ background: 'linear-gradient(160deg, #0D2B4E 0%, #1A3D66 60%, #254F7A 100%)' }}>
+      <section className="min-h-[60vh] flex items-center justify-center relative">
+        <img src="/images/tiki-pool-dusk.jpg" alt="Lake Shadroe pool and tiki area" className="absolute inset-0 w-full h-full object-cover" />
+        <div className="absolute inset-0 bg-[#0D2B4E]/70" />
         <div className="relative z-10 text-center px-6 max-w-3xl mx-auto">
           <Label>Lake Shadroe Resort &amp; Marina</Label>
           <h1 className="text-5xl md:text-7xl text-white leading-[0.95] tracking-tight mb-6">

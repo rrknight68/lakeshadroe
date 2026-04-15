@@ -24,10 +24,10 @@ export default function Home() {
   return (
     <main>
       {/* HERO */}
-      <section className="relative min-h-screen flex items-center justify-center overflow-hidden" style={{ background: 'linear-gradient(160deg, #0D2B4E 0%, #1A3D66 40%, #254F7A 100%)' }}>
-        {/* Atmospheric pattern */}
-        <div className="absolute inset-0 opacity-[0.03]" style={{ backgroundImage: 'radial-gradient(circle at 20% 80%, #C89A3A 1px, transparent 1px), radial-gradient(circle at 80% 20%, #C89A3A 1px, transparent 1px)', backgroundSize: '60px 60px' }} />
-        <svg className="absolute bottom-0 left-0 right-0" viewBox="0 0 1440 120" fill="none" preserveAspectRatio="none" style={{ height: '120px', width: '100%' }}>
+      <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
+        <img src="/images/hero-pool-dusk.jpg" alt="Lake Shadroe Resort & Marina" className="absolute inset-0 w-full h-full object-cover" />
+        <div className="absolute inset-0 bg-gradient-to-b from-[#0D2B4E]/70 via-[#0D2B4E]/50 to-[#0D2B4E]/80" />
+        <svg className="absolute bottom-0 left-0 right-0 z-10" viewBox="0 0 1440 120" fill="none" preserveAspectRatio="none" style={{ height: '120px', width: '100%' }}>
           <path d="M0 120L48 108C96 96 192 72 288 66C384 60 480 72 576 78C672 84 768 84 864 78C960 72 1056 60 1152 60C1248 60 1344 72 1392 78L1440 84V120H0Z" fill="#F9F7F3" />
         </svg>
 
@@ -117,7 +117,11 @@ export default function Home() {
       </S>
 
       {/* RESIDENCES */}
-      <S id="residences" className="bg-[#0D2B4E]">
+      <section className="relative">
+        <img src="/images/building-water.jpg" alt="Lake Shadroe building from the water" loading="lazy" className="w-full h-[50vh] object-cover" />
+        <div className="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-[#0D2B4E]" />
+      </section>
+      <S id="residences" className="bg-[#0D2B4E] !pt-0">
         <div className="text-center mb-16">
           <Label>The Residences</Label>
           <h2 className="text-3xl md:text-4xl text-white">Two unit types. Every floor.</h2>
@@ -146,6 +150,12 @@ export default function Home() {
           Every unit features panoramic water views, luxury finishes, and furniture packages designed for resort rental performance.
         </p>
       </S>
+
+      {/* OWNERSHIP IMAGE */}
+      <section className="relative">
+        <img src="/images/balcony-dusk.jpg" alt="View from Lake Shadroe residence balcony at dusk" loading="lazy" className="w-full h-[40vh] object-cover" />
+        <div className="absolute inset-0 bg-gradient-to-b from-[#0D2B4E] via-transparent to-[#F9F7F3]" />
+      </section>
 
       {/* TWO WAYS TO OWN */}
       <S id="ownership">
@@ -192,7 +202,11 @@ export default function Home() {
       </S>
 
       {/* AMENITIES */}
-      <S className="bg-[#0D2B4E]">
+      <section className="relative">
+        <img src="/images/pool-infinity.jpg" alt="Infinity pool at Lake Shadroe" loading="lazy" className="w-full h-[45vh] object-cover" />
+        <div className="absolute inset-0 bg-gradient-to-b from-[#F9F7F3] via-transparent to-[#0D2B4E]" />
+      </section>
+      <S className="bg-[#0D2B4E] !pt-0">
         <div className="text-center mb-16">
           <Label>Amenities</Label>
           <h2 className="text-3xl md:text-4xl text-white">Resort living. Every day.</h2>
@@ -264,13 +278,16 @@ export default function Home() {
               ))}
             </div>
           </div>
-          <div className="aspect-[4/3] overflow-hidden">
-            <iframe
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3579.5!2d-82.0158!3d26.6208!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjbCsDM3JzE1LjAiTiA4MsKwMDAnNTcuMCJX!5e0!3m2!1sen!2sus!4v1"
-              width="100%" height="100%" style={{ border: 0 }} allowFullScreen loading="lazy"
-              referrerPolicy="no-referrer-when-downgrade"
-              title="Lake Shadroe Location"
-            />
+          <div className="space-y-4">
+            <img src="/images/building-day.jpg" alt="Lake Shadroe Resort from the water" loading="lazy" className="w-full aspect-[4/3] object-cover" />
+            <div className="aspect-[2/1] overflow-hidden">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3579.5!2d-82.0158!3d26.6208!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjbCsDM3JzE1LjAiTiA4MsKwMDAnNTcuMCJX!5e0!3m2!1sen!2sus!4v1"
+                width="100%" height="100%" style={{ border: 0 }} allowFullScreen loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+                title="Lake Shadroe Location"
+              />
+            </div>
           </div>
         </div>
       </S>

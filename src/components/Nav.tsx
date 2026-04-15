@@ -24,8 +24,8 @@ export default function Nav() {
       }`}
     >
       <div className="max-w-7xl mx-auto px-6 lg:px-10 h-20 flex items-center justify-between">
-        <Link to="/" className="font-label text-sm tracking-[0.25em] uppercase text-[#C89A3A] hover:text-[#E2B95A] transition-colors">
-          Lake Shadroe
+        <Link to="/" className="flex items-center">
+          <img src="/images/logo-gold-navy.png" alt="Lake Shadroe" className="h-10 w-auto" style={{ filter: 'brightness(0) invert(1)' }} />
         </Link>
         <div className="hidden md:flex items-center gap-10">
           {navLinks.map(l => (
