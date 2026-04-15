@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Cinzel:wght@400;500;600;700&family=DM+Mono:wght@400;500&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap');
+
+:root {
+  --navy: #0D2B4E;
+  --navy-mid: #1A3D66;
+  --navy-light: #254F7A;
+  --gold: #C89A3A;
+  --gold-light: #E2B95A;
+  --cream: #F9F7F3;
+  --parchment: #F2EDE3;
+  --muted: #8A8A94;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Lora', 'Georgia', serif;
+  color: var(--navy);
+  background: var(--cream);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3 { font-family: 'Cormorant Garamond', 'Georgia', serif; font-weight: 400; }
+
+.font-label { font-family: 'Cinzel', serif; }
+.font-mono { font-family: 'DM Mono', monospace; }
+.font-body { font-family: 'Lora', 'Georgia', serif; }
+.font-heading { font-family: 'Cormorant Garamond', 'Georgia', serif; }
+
+.section { padding: 96px 24px; }
+@media (max-width: 768px) { .section { padding: 64px 16px; } }
+
+.gold-line { width: 48px; height: 2px; background: var(--gold); margin: 0 auto 24px; }
+.gold-line-left { width: 48px; height: 2px; background: var(--gold); margin-bottom: 24px; }
