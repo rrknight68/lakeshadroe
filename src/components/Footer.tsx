@@ -23,9 +23,12 @@ export default function Footer() {
             </div>
           </div>
           <div>
-            <div className="font-label text-[10px] tracking-[0.2em] uppercase text-white/40 mb-4">Developer</div>
+            <div className="font-label text-[10px] tracking-[0.2em] uppercase text-white/40 mb-4">Project Team</div>
             <p className="text-sm text-white/50 leading-relaxed font-body">
-              A Vantage Point Investments Development
+              Developed by White Stone Developments
+            </p>
+            <p className="text-sm text-white/50 leading-relaxed font-body mt-1">
+              Sales &amp; marketing by Vantage Point Investments LLC
             </p>
             <a href="https://vpiflorida.com" className="inline-block mt-3 text-sm text-[#C89A3A] hover:text-[#E2B95A] transition-colors font-body">
               vpiflorida.com &rarr;

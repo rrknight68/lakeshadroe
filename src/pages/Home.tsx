@@ -85,37 +85,6 @@ export default function Home() {
         </div>
       </S>
 
-      {/* THE OPERATOR */}
-      <S>
-        <div className="grid md:grid-cols-2 gap-16 items-center">
-          <div>
-            <Label>The Operator</Label>
-            <h2 className="text-3xl md:text-4xl mb-6">Managed by Roelens Vacations</h2>
-            <p className="text-[#5A6478] leading-relaxed mb-6 font-body">
-              Koen Roelens isn't a hired manager — he's an equity investor in Lake Shadroe and the resort's professional operator. With 300+ vacation rental units under management in Cape Coral, Roelens Vacations brings institutional-grade hospitality to every residence.
-            </p>
-          </div>
-          <div className="grid grid-cols-2 gap-4">
-            <div className="bg-[#0D2B4E] p-6 text-center">
-              <div className="font-mono text-2xl text-[#C89A3A]">300+</div>
-              <div className="font-label text-[9px] tracking-[0.15em] uppercase text-white/50 mt-2">Units Managed</div>
-            </div>
-            <div className="bg-[#0D2B4E] p-6 text-center">
-              <div className="font-mono text-2xl text-[#C89A3A]">15+</div>
-              <div className="font-label text-[9px] tracking-[0.15em] uppercase text-white/50 mt-2">Years in Cape Coral</div>
-            </div>
-            <div className="bg-[#0D2B4E] p-6 text-center">
-              <div className="font-mono text-2xl text-[#C89A3A]">Equity</div>
-              <div className="font-label text-[9px] tracking-[0.15em] uppercase text-white/50 mt-2">Aligned Operator</div>
-            </div>
-            <div className="bg-[#0D2B4E] p-6 text-center">
-              <div className="font-mono text-2xl text-[#C89A3A]">Full</div>
-              <div className="font-label text-[9px] tracking-[0.15em] uppercase text-white/50 mt-2">Service Management</div>
-            </div>
-          </div>
-        </div>
-      </S>
-
       {/* RESIDENCES */}
       <section className="relative">
         <img src="/images/building-water.jpg" alt="Lake Shadroe building from the water" loading="lazy" className="w-full h-[50vh] object-cover" />
@@ -168,7 +137,7 @@ export default function Home() {
             <div className="font-label text-[10px] tracking-[0.2em] uppercase text-[#C89A3A] mb-4">Whole Ownership</div>
             <div className="font-mono text-3xl text-[#0D2B4E] mb-2">From $1,069,000</div>
             <p className="text-sm text-[#5A6478] leading-relaxed mb-6 font-body">
-              Full deeded ownership. Generate rental income through Roelens Vacations, use personally, or both. 6 launch units at priority pricing.
+              Full deeded ownership. Generate rental income through the on-site rental program, use personally, or both. 6 launch units at priority pricing.
             </p>
             <a href="https://lake-shadroe-owners.vercel.app" className="inline-block font-label text-[10px] tracking-[0.15em] uppercase px-6 py-3 bg-[#0D2B4E] text-[#C89A3A] hover:bg-[#1A3D66] transition-colors">
               View Available Units
@@ -217,7 +186,7 @@ export default function Home() {
             { name: 'Waterfront Restaurant', desc: 'Gulf-inspired cuisine, panoramic water views' },
             { name: 'Full-Service Marina', desc: 'Wet slips, Gulf access via Burnt Store corridor' },
             { name: 'Infinity Pool & Mini-Beach', desc: 'Resort-style pool, jacuzzi, private beach' },
-            { name: 'On-Site Management', desc: '24/7 professional operations by Roelens Vacations' },
+            { name: 'On-Site Management', desc: '24/7 professional on-site operations' },
             { name: 'Commercial Space', desc: '15,000 SF ground-floor commercial' },
           ].map(a => (
             <div key={a.name} className="border border-white/10 p-6">
@@ -292,13 +261,13 @@ export default function Home() {
         </div>
       </S>
 
-      {/* DEVELOPER */}
+      {/* PROJECT TEAM */}
       <S>
         <div className="max-w-3xl mx-auto text-center">
-          <Label>Developer</Label>
-          <h2 className="text-3xl md:text-4xl mb-6">A Vantage Point Investments Development</h2>
+          <Label>Project Team</Label>
+          <h2 className="text-3xl md:text-4xl mb-6">Developed by White Stone Developments</h2>
           <p className="text-[#5A6478] leading-relaxed font-body mb-6">
-            VPI is a Southwest Florida real estate development and syndication platform led by Robert Knight, Managing Principal. 18+ years across investor, developer, and licensed Realtor roles. Lake Shadroe is VPI's flagship — a ground-up condo-hotel designed for institutional-grade returns with permanently protected income rights.
+            White Stone Developments is the sole developer of Lake Shadroe. Sales and marketing are handled by Vantage Point Investments LLC, a Southwest Florida real estate investment platform led by Robert Knight, Managing Principal, with 18+ years across investor and licensed Realtor roles.
           </p>
           <a href="https://vpiflorida.com" target="_blank" rel="noopener noreferrer" className="inline-block font-label text-[10px] tracking-[0.15em] uppercase px-6 py-3 border border-[#C89A3A] text-[#C89A3A] hover:bg-[#C89A3A] hover:text-[#0D2B4E] transition-colors">
             vpiflorida.com

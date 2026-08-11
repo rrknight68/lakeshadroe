@@ -29,16 +29,16 @@ export default function Contact() {
           <div>
             <div className="mb-12">
               <Label>Sales</Label>
-              <h3 className="text-xl mb-2">Koen Roelens</h3>
-              <p className="text-sm text-[#5A6478] mb-1 font-body">Resort Manager &amp; Sales</p>
-              <a href="tel:+12396735112" className="block text-sm text-[#0D2B4E] font-mono hover:text-[#C89A3A] transition-colors">(239) 673-5112</a>
-              <a href="mailto:koen@roelensvacations.com" className="block text-sm text-[#0D2B4E] hover:text-[#C89A3A] transition-colors font-body">koen@roelensvacations.com</a>
+              <h3 className="text-xl mb-2">Deborah Knight</h3>
+              <p className="text-sm text-[#5A6478] mb-1 font-body">Vantage Point Investments &middot; FL SL3332353</p>
+              <a href="tel:+12394646887" className="block text-sm text-[#0D2B4E] font-mono hover:text-[#C89A3A] transition-colors">(239) 464-6887</a>
+              <a href="mailto:deborah@vpiflorida.com" className="block text-sm text-[#0D2B4E] hover:text-[#C89A3A] transition-colors font-body">deborah@vpiflorida.com</a>
             </div>
 
             <div className="mb-12">
-              <Label>Development</Label>
+              <Label>Sales &amp; Marketing</Label>
               <h3 className="text-xl mb-2">Robert Knight</h3>
-              <p className="text-sm text-[#5A6478] mb-1 font-body">Managing Principal</p>
+              <p className="text-sm text-[#5A6478] mb-1 font-body">Managing Principal, Vantage Point Investments &middot; FL SL3481954</p>
               <a href="tel:+12393149707" className="block text-sm text-[#0D2B4E] font-mono hover:text-[#C89A3A] transition-colors">(239) 314-9707</a>
               <a href="mailto:rob@vpiflorida.com" className="block text-sm text-[#0D2B4E] hover:text-[#C89A3A] transition-colors font-body">rob@vpiflorida.com</a>
             </div>
