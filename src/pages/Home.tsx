@@ -265,9 +265,9 @@ export default function Home() {
       <S>
         <div className="max-w-3xl mx-auto text-center">
           <Label>Project Team</Label>
-          <h2 className="text-3xl md:text-4xl mb-6">Developed by White Stone Developments</h2>
+          <h2 className="text-3xl md:text-4xl mb-6">Developed by Vantage Point Investments LLC</h2>
           <p className="text-[#5A6478] leading-relaxed font-body mb-6">
-            White Stone Developments is the sole developer of Lake Shadroe. Sales and marketing are handled by Vantage Point Investments LLC, a Southwest Florida real estate investment platform led by Robert Knight, Managing Principal, with 18+ years across investor and licensed Realtor roles.
+            Vantage Point Investments LLC is the developer of Lake Shadroe and handles sales and marketing. VPI is a Southwest Florida real estate investment platform led by Robert Knight, Managing Principal, with 18+ years across investor and licensed Realtor roles.
           </p>
           <a href="https://vpiflorida.com" target="_blank" rel="noopener noreferrer" className="inline-block font-label text-[10px] tracking-[0.15em] uppercase px-6 py-3 border border-[#C89A3A] text-[#C89A3A] hover:bg-[#C89A3A] hover:text-[#0D2B4E] transition-colors">
             vpiflorida.com

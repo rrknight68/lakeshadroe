@@ -25,7 +25,7 @@ export default function Footer() {
           <div>
             <div className="font-label text-[10px] tracking-[0.2em] uppercase text-white/40 mb-4">Project Team</div>
             <p className="text-sm text-white/50 leading-relaxed font-body">
-              Developed by White Stone Developments
+              Developed by Vantage Point Investments LLC
             </p>
             <p className="text-sm text-white/50 leading-relaxed font-body mt-1">
               Sales &amp; marketing by Vantage Point Investments LLC
